@@ -1,0 +1,277 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.container {
+    width: 80%;
+    margin: 0 auto;
+}
+
+.siteNav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 30px;
+}
+
+.navList {
+    display: flex;
+    gap: 72px;
+    color: #292929;
+}
+
+.navItem {
+    list-style: none;
+}
+
+.navLink {
+    text-decoration: none;
+    color: #292929;
+    font-family: Lato;
+    font-size: 20px;
+}
+
+.navLinks {
+    display: flex;
+    align-items: center;
+    gap: 35px;
+    font-size: 20px;
+}
+
+.firstLinks {
+    text-decoration: none;
+    color: #292929;
+}
+
+.secondLinks {
+    text-decoration: none;
+    background-color: #01996D;
+    padding: 13px 50px;
+    border-radius: 4px;
+    color: #FFFFFF;
+}
+
+.hero {
+    background-image: url(./images.png/BG\ \(1\).svg);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    height: 895px;
+    margin-top: 30px;
+}
+
+.heroTitle {
+    color: #01996D;
+    font-family: Georgia;
+    font-weight: 700;
+    font-size: 65px;
+    padding-top: 175px;
+}
+
+.heroText {
+    font-family: lato;
+    color: #484848;
+    padding-bottom: 38px;
+    font-size: 20px;
+}
+
+.facility {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 169px;
+    align-items: center;
+}
+
+.facilityminiText {
+    font-family: Lato;
+    font-weight: 600;
+    font-size: 24px;
+    color: #424242;
+}
+
+.facilitiyText {
+    color: #01996D;
+    font-family: Georgia;
+    font-weight: 700;
+    font-size: 50px;
+}
+
+.facilitiyRight {
+    width: 671;
+    height: 269;
+    color: #424242;
+}
+
+.facilityCard {
+    align-items: center;
+}
+
+.Cardnavlist {
+    display: flex;
+    margin-top: 245px;
+    justify-content: space-between;
+    align-items: center;
+    width: 390px;
+    height: 937px;
+    gap: 95px;
+}
+
+.cardnavitem1 {
+    list-style: none;
+}
+
+.cardnavitem2 {
+    list-style: none;
+    margin-top: 205px;
+}
+
+.cardnavitem3 {
+    list-style: none;
+}
+
+.btnhero {
+    background-color: #245852;
+    display: flex;
+
+
+
+
+}
+
+.btnHeroLeft {
+    padding: 310px 31px 207px 207px;
+
+}
+
+.btnHeroRight {
+
+    padding: 229px 206px 176px;
+
+}
+
+.btnherotitle {
+
+    font-family: Georgia;
+    font-weight: 700;
+    font-size: 40px;
+    color: #FFFFFF;
+}
+
+.btnherotext {
+    padding-bottom: 57px;
+    font-family: Lato;
+    font-weight: 600;
+    font-size: 20px;
+    color: #FFFFFF;
+}
+
+.asidehero {
+    padding: 818px;
+    padding: 229px;
+    width: 200px;
+    height: 100px;
+}
+
+.sectionOne {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.sectionLeft img {
+    width: 500px;
+    height: 400px;
+}
+
+.sectionLeft {
+    padding: 120px 86px 242px 235px;
+
+}
+
+
+.sectionRight {
+    padding-right: 175px;
+    padding-bottom: 185px;
+}
+
+.sectionMiniTitle {
+    font-family: Lato;
+    font-weight: 600px;
+    font-size: 20px;
+    color: #424242;
+    padding-bottom: 10px;
+}
+
+.sectionTitle {
+    font-family: Georgia;
+    font-weight: 700;
+    font-size: 45px;
+    color: #01996D;
+    padding-bottom: 20px;
+}
+
+.sectionText {
+    font-family: Lato;
+    font-weight: 400;
+    padding-bottom: 40px;
+}
+
+.sectionLink {
+    background-color: #01996D;
+    text-decoration: none;
+    color: #FFFFFF;
+    width: 227;
+    height: 65;
+    border-radius: 4px;
+    border-width: 1px;
+    padding-top: 20px;
+    padding-right: 50px;
+    padding-bottom: 20px;
+    padding-left: 50px;
+    gap: 30px;
+
+}
+
+.footerOne {
+    background-color: #245852;
+    padding-top: 95px;
+    height: 500px;
+    align-items: center;
+}
+
+.footerNav {}
+
+.footerLogo {
+    color: #FFFFFF;
+    /* padding: 95px 1537px 504px 275px; */
+}
+
+.footerLinkTitle {
+    font-family: Avenir;
+    font-weight: 900;
+    font-size: 40px;
+    text-decoration: none;
+    color: #FFFFFF;
+    
+
+}
+
+.footerList {}
+
+.footerItem {
+    list-style: none;
+
+}
+
+.footerLink {
+    padding-top: 60px;
+    text-decoration: none;
+    font-family: Lato;
+    font-weight: 600;
+    font-size: 25px;
+    color: #FFFFFF;
+    line-height: 30px;
+
+}
